@@ -1,0 +1,144 @@
+/* teaser-dell.css */
+
+.teaser-dell {
+  background: #0e2a4d;
+  overflow: hidden;
+  font-family: inherit;
+  width: 100%;
+}
+
+.teaser-dell__inner {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 40px 48px 80px;
+  gap: 48px;
+}
+
+/* ── Left: content ── */
+.teaser-dell__content {
+  flex: 0 0 380px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.teaser-dell__content h3,
+.teaser-dell__content h2:first-of-type {
+  color: #c8d8ea;
+  font-size: 13px;
+  font-weight: 400;
+  margin: 0 0 10px;
+  letter-spacing: 0.03em;
+  text-transform: none;
+}
+
+.teaser-dell__content h1,
+.teaser-dell__content h2 {
+  color: #ffffff;
+  font-size: 36px;
+  font-weight: 300;
+  line-height: 1.15;
+  margin: 0 0 18px;
+}
+
+/* If h3 used for eyebrow, h1 for headline */
+.teaser-dell__content h3 ~ h1,
+.teaser-dell__content h3 ~ h2 {
+  font-size: 36px;
+}
+
+.teaser-dell__content p:not(.teaser-dell__ctas) {
+  color: #b0c8df;
+  font-size: 14px;
+  line-height: 1.65;
+  margin: 0 0 28px;
+}
+
+/* ── CTAs ── */
+.teaser-dell__ctas {
+  display: flex !important;
+  align-items: center;
+  gap: 4px;
+  margin: 0 !important;
+}
+
+.teaser-dell__btn-primary {
+  background: #0076ce;
+  color: #fff !important;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 10px 22px;
+  border-radius: 3px;
+  text-decoration: none !important;
+  border: 2px solid #0076ce;
+  white-space: nowrap;
+  display: inline-block;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.teaser-dell__btn-primary:hover {
+  background: #005fa3;
+  border-color: #005fa3;
+}
+
+.teaser-dell__btn-text {
+  color: #fff !important;
+  font-size: 14px;
+  font-weight: 400;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 16px;
+  white-space: nowrap;
+}
+
+.teaser-dell__btn-text::after {
+  content: " →";
+  margin-left: 4px;
+}
+
+.teaser-dell__btn-text:hover {
+  text-decoration: underline !important;
+}
+
+/* ── Right: image ── */
+.teaser-dell__image {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.teaser-dell__image picture {
+  display: block;
+  border-radius: 6px;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+}
+
+.teaser-dell__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ── Mobile ── */
+@media (max-width: 767px) {
+  .teaser-dell__inner {
+    flex-direction: column-reverse;
+    padding: 32px 24px;
+    gap: 24px;
+  }
+
+  .teaser-dell__content {
+    flex: none;
+    width: 100%;
+  }
+
+  .teaser-dell__content h1,
+  .teaser-dell__content h2 {
+    font-size: 26px;
+  }
+}
